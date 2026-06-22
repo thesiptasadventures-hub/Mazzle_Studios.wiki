@@ -1,1 +1,0 @@
-[Insanity Maze Wiki](https://github.com/thesiptasadventures-hub/Mazzle_Studios/wiki/Insanity-Maze-Wiki)
