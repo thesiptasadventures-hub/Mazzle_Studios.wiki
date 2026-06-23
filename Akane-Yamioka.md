@@ -48,6 +48,9 @@
   <tr>
     <td><b>Appearances:</b><br><i>Insanity Maze</i></td>
   </tr>
+  <tr>
+    <td><b>Family:</b><br>Shiro Yamioka (Mother)<br>Aoi Yamioka (Twin young sister)<br>Midori Yamioka (Twin younger sister></td>
+  </tr>
 </table>
 
 Akane Yamioka, also known as Aka Yamioka, is one of the first enemies the player may encounter in <i>Insanity Maze</i>. Despite being the main character, she is not the most dangerous in the game, as her behavior is patrol and semi-patrolling. Akane Yamioka was the first character to be added to Insanity Maze.
