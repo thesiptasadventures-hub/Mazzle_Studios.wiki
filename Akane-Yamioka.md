@@ -49,7 +49,7 @@
     <td><b>Appearances:</b><br><i>Insanity Maze</i></td>
   </tr>
   <tr>
-    <td><b>Family:</b><br>Shiro Yamioka (Mother)<br>Aoi Yamioka (Twin young sister)<br>Midori Yamioka (Twin younger sister></td>
+    <td><b>Family:</b><br>Shiro Yamioka (Mother)<br>Aoi Yamioka (Twin young sister)<br>Midori Yamioka (Twin younger sister)</td>
   </tr>
 </table>
 
