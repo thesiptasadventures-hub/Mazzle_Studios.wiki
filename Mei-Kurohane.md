@@ -19,37 +19,34 @@
     </td>
   </tr>
   <tr>
-    <td><b>Name:</b><br>Akane Yamioka</td>
+    <td><b>Name:</b><br>Mei Kurohane</td>
   </tr>
   <tr>
-    <td><b>Alias:</b><br>Aka Yamioka<br>Red Girl (Alpha version)</td>
-  </tr>
-  <tr>
-    <td><b>Age:</b><br>18</td>
+    <td><b>Age:</b><br>20</td>
   </tr>
   <tr>
     <td><b>Debut:</b><br><i>Insanity Maze</i></td>
   </tr>
   <tr>
-    <td><b>Behavior:</b><br>Patrolling / Semipatrolling</td>
+    <td><b>Behavior:</b><br>Pursuer</td>
   </tr>
   <tr>
     <td><b>Can kill player:</b><br>Yes</td>
   </tr>
   <tr>
-    <td><b>Can kill player while flashlight off:</b><br>No</td>
+    <td><b>Can kill player while flashlight off:</b><br>Yes</td>
   </tr>
   <tr>
     <td><b>Can kill player while using Crystal of Invincibility:</b><br>No</td>
   </tr>
   <tr>
-    <td><b>Round that she starts:</b><br>1</td>
+    <td><b>Round that she starts:</b><br>2</td>
   </tr>
   <tr>
     <td><b>Appearances:</b><br><i>Insanity Maze</i></td>
   </tr>
   <tr>
-    <td><b>Family:</b><br>Shiro Yamioka (Mother)<br>Aoi Yamioka (Twin young sister)<br>Midori Yamioka (Twin younger sister)</td>
+    </b><br><i>Unknown</i></td>
   </tr>
 </table>
 
