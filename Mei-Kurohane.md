@@ -50,19 +50,17 @@
   </tr>
 </table>
 
-Akane Yamioka, also known as Aka Yamioka, is one of the first enemies the player may encounter in <i>Insanity Maze</i>. Despite being the main character, she is not the most dangerous in the game, as her behavior is patrol and semi-patrolling. Akane Yamioka was the first character to be added to Insanity Maze.
+Mei Kurohane, or just Mei, is one of the antagonist characters in <i>Insanity Maze</i>, and possibly one of the most dangerous characters from the game, due to her behavior. Mei is one of the oldest characters created for Insanity Maze, being the 3rd oldest.
 ### Behavior
-Since Insanity Maze was restarted from scratch, Aka in the old version had slightly different behavior compared to the current version. The only things they have in common is that getting too close to her, upon detecting the player, will cause her to laugh, and the mechanics of the flashlight are such that when it's turned off, it can't kill you, nor can it see you, and each Round or difficulty Aka becomes more aggressive (becoming faster)
-### Current behavior
-Aka usually patrols the maze randomly at the beginning of the game, but as her difficulty increases, she becomes more likely to pick up a random spot near the player within a 15-meter radius. Once the player has the flashlight on, without using the invincibility crystal, and gets too close to it (at least 2 meters away) or passes in front of it, it will change its course towards the player. This will continue until the player loses sight or range of the player.
-### Former behavior
-Aka patrols a completely random area, eventually finding the player, provided the player enters her detection radius, which increases with each round. This would eventually allow Aka to detect the player from a considerable distance. The first Alpha version, Aka, had no difficulty limit, which would cause it to increase its detection radius and speed until it eventually caught the Player.
+As mentioned, Mei is one of the most dangerous characters in the game, because her behavior, as she pursues the player regardless of where they are. The only way to prevent Mei from killing you is to shine a light on her face, which will leave her stunned. When this happens, she covers her face (the first time, a bug occurs where this animation doesn't play, but it does play the second time). If you stop shining the flashlight on her face, she will remain stunned for another 5 seconds before resuming her pursuit of you. Mei is one of the characters who can kill you even with the flashlight turned off, after all, her weakness is having light shone in her face. Mei constantly makes a moaning sound; you will be able to hear it when you are near her.
+### Former Behavior
+The only difference between how Mei behaves now and how she used to behave is how she reacts when stunned. Previously, if you stopped shining light on her, she would immediately resume chasing you, rather than standing still for 5 seconds.
 
 <br clear="right">
 
 ## Overview
 
-Akane Yamioka is an enemy in <i>Insanity Maze</i> who primarily uses patrolling and semipatrolling behavior. She can kill the player under normal conditions, but she cannot do so if the player's flashlight is turned off or if the player is protected by the Crystal of Invincibility.
+Mei Kurohane is an enemy in <i>Insanity Maze</i> who have the behavior of a pursuer toward the player, constantly following them wherever they go; the only way to stop it is by shining a light in its direction. She can kill the player under normal conditions, but she cannot while she is stunned or if the player is protected by the Crystal of Invincibility.
 
 ## Appearance
 
