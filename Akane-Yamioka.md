@@ -76,10 +76,11 @@ Akane's appearance varies depending on the version of the game. Her main design 
 ## Appearance Gallery
 
 ### <a id="default-appearance"></a>Default
-[Put Akane's default image here]
+<img width="128" height="128" alt="Akane" src="https://github.com/user-attachments/assets/ab0555a8-ba61-4631-8733-f442440b69c1" />
+
 
 ### <a id="alpha-appearance"></a>Alpha version / Red Girl
-[Put Akane's alpha version image here]
+<img width="232" height="520" alt="image" src="https://github.com/user-attachments/assets/f889774c-b01a-44f3-852e-b18b600652d9" />
 
 ---
 
